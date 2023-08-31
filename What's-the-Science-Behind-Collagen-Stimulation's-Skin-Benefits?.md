@@ -12,7 +12,7 @@ Collagen stimulation initiates a series of cellular events that lead to skin rej
 
 **Microtrauma:** Techniques like microneedling or laser therapy create controlled micro-injuries in the skin. These small wounds activate the body's repair response, involving inflammation and cell signalling.
 
-**Inflammatory Response: **Inflammation is the body's natural reaction to injury. During collagen stimulation, inflammatory molecules are released, attracting immune cells to the treatment site.
+**Inflammatory Response:** Inflammation is the body's natural reaction to injury. During collagen stimulation, inflammatory molecules are released, attracting immune cells to the treatment site.
 
 **Growth Factor Release:** Immune cells and damaged skin cells release growth factors, signalling molecules that instruct cells to divide, differentiate, and create new tissue. These growth factors play a central role in collagen synthesis.
 
@@ -22,11 +22,11 @@ Collagen stimulation initiates a series of cellular events that lead to skin rej
 
 Collagen synthesis is a complex process involving multiple steps:
 
-**Triple Helix Formation: **Collagen is formed as a triple helix structure, composed of three protein chains intertwined like a rope. This structure provides strength and stability to the skin.
+**Triple Helix Formation:** Collagen is formed as a triple helix structure, composed of three protein chains intertwined like a rope. This structure provides strength and stability to the skin.
 
 **Maturation and Cross-Linking:** Newly synthesized collagen undergoes maturation and cross-linking. Cross-links are bonds between collagen molecules that contribute to the protein's stability and resistance to degradation.
 
-**Integration into Skin Structure: **The newly formed collagen fibres are incorporated into the skin's extracellular matrix, reinforcing its structural integrity and enhancing firmness.
+**Integration into Skin Structure:** The newly formed collagen fibres are incorporated into the skin's extracellular matrix, reinforcing its structural integrity and enhancing firmness.
 
 ## Visible Benefits
 
