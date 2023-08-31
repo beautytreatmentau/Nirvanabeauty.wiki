@@ -32,11 +32,11 @@ Collagen synthesis is a complex process involving multiple steps:
 
 The scientific principles underlying collagen stimulation translate into tangible skin benefits:
 
-## Wrinkle Reduction: Increased collagen production plumps the skin, reducing the appearance of wrinkles and fine lines.
+**Wrinkle Reduction:** Increased collagen production plumps the skin, reducing the appearance of wrinkles and fine lines.
 
-## Firmness and Elasticity: Collagen's presence enhances skin's elasticity and firmness, leading to a more youthful appearance.
+**Firmness and Elasticity:** Collagen's presence enhances skin's elasticity and firmness, leading to a more youthful appearance.
 
-## Improved Texture: Collagen remodelling contributes to smoother skin texture, making the skin look more even and refined.
+**Improved Texture:** Collagen remodelling contributes to smoother skin texture, making the skin look more even and refined.
 
 ## Individual Variation and Maintenance
 
